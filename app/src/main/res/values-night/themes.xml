@@ -2,7 +2,7 @@
 <resources>
     <color name="window_bg">#161513</color>
 
-    <style name="Theme.PszczeliStraznik" parent="android:Theme.Material.NoActionBar">
+    <style name="Theme.Bzzz" parent="android:Theme.Material.NoActionBar">
         <item name="android:windowBackground">@color/window_bg</item>
         <item name="android:statusBarColor">@android:color/transparent</item>
         <item name="android:navigationBarColor">@android:color/transparent</item>

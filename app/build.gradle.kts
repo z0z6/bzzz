@@ -10,11 +10,11 @@ fun cfg(name: String): String =
     (System.getenv(name) ?: project.findProperty(name) as String? ?: "").trim()
 
 android {
-    namespace = "pl.pszczelistraznik.app"
+    namespace = "pl.bzzz.app"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "pl.pszczelistraznik.app"
+        applicationId = "pl.bzzz.app"
         minSdk = 26
         targetSdk = 35
         versionCode = (System.getenv("GITHUB_RUN_NUMBER") ?: "1").toInt()
@@ -86,6 +86,7 @@ dependencies {
     implementation("androidx.compose.animation:animation")
     implementation("androidx.compose.material3:material3")
     implementation("androidx.work:work-runtime-ktx:2.10.0")
+    implementation("androidx.exifinterface:exifinterface:1.3.7")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.9.0")
 
     // Mapa OpenStreetMap

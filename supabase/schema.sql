@@ -1,5 +1,5 @@
 -- =====================================================================
---  Pszczeli Strażnik – baza ostrzeżeń (Supabase / PostgreSQL)
+--  bzzz – baza ostrzeżeń (Supabase / PostgreSQL)
 --  Wklej całość w: Supabase → SQL Editor → New query → Run
 -- =====================================================================
 
