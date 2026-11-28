@@ -1,0 +1,93 @@
+# 🐝 Pszczeli Strażnik
+
+Aplikacja na Androida dla pszczelarzy — wspólna sieć ostrzeżeń o chorobach i szkodnikach,
+ostrzeżenia przed groźną pogodą i baza sprawdzonych sposobów ochrony uli.
+Interfejs w stylu macOS (półprzezroczyste karty, „światła” okna, dok, kolorowe kafelki ikon,
+tryb jasny i ciemny).
+
+## Funkcje
+
+| | |
+|---|---|
+| **Mapa ostrzeżeń (OpenStreetMap)** | Pszczelarz zaznacza stwierdzoną chorobę/szkodnika. Na mapie pojawia się **obszar**, nie punkt. Inni mogą potwierdzić zgłoszenie („Też mam”), autor może je wycofać. Filtry według chorób. |
+| **Prywatność lokalizacji** | Mapa jest podzielona na **stałą siatkę** kratek 2 / 5 / 10 km. Do serwera trafia tylko środek kratki, w której leży wskazany punkt. Siatka nie jest losowa, więc kilka zgłoszeń z jednej pasieki nie pozwala „uśrednić” jej położenia. Dokładne położenie pasieki zostaje w telefonie. Aplikacja prosi tylko o *przybliżoną* lokalizację. |
+| **Pogoda dla pszczół (Open-Meteo)** | Prognoza 7 dni + analiza zagrożeń: przymrozki w sezonie, silny mróz, upał, wichura, burza/grad, ulewa, śnieg, długi okres bez lotów, odwilż zimą, a także **okno do zabiegów** przeciwwarrozowych. Ocena warunków lotów na każdy dzień. |
+| **Powiadomienia w tle** | Co ~3 godziny: groźna pogoda na 2 dni naprzód i nowe zgłoszenia chorób w promieniu alarmowym (10–100 km). |
+| **Porady** | 15 chorób i szkodników (warroza, zgnilec amerykański i europejski, nosemoza, grzybica wapienna, wirusy, barciak, Aethina, Tropilaelaps, szerszeń azjatycki, zatrucia…): objawy, profilaktyka, postępowanie, informacja o obowiązku zgłoszenia. Kalendarz prac na każdy miesiąc i zalecenia pogodowe. |
+
+## Kompilacja w GitHub Actions
+
+1. Utwórz repozytorium na GitHubie i wypchnij do niego zawartość tego folderu.
+2. Workflow `.github/workflows/android.yml` uruchomi się sam przy każdym `push` (albo ręcznie: **Actions → Build APK → Run workflow**).
+3. Gotowy plik APK pobierzesz z zakładki **Actions → (ostatni przebieg) → Artifacts → PszczeliStraznik-apk**.
+4. Wypchnięcie tagu, np. `git tag v1.0.0 && git push --tags`, utworzy też **Release** z APK.
+
+Bez żadnych sekretów aplikacja się zbuduje i będzie działać w **trybie lokalnym**
+(pogoda, porady, mapa — ale zgłoszenia zostają tylko w telefonie).
+
+### Sekrety repozytorium (Settings → Secrets and variables → Actions)
+
+| Sekret | Do czego |
+|---|---|
+| `SUPABASE_URL` | adres projektu, np. `https://abcd1234.supabase.co` |
+| `SUPABASE_KEY` | klucz **publiczny** (*publishable* `sb_publishable_…` albo starszy *anon*) |
+| `SIGNING_KEYSTORE_BASE64` | (opcjonalnie) własny klucz podpisu w base64 |
+| `SIGNING_STORE_PASSWORD`, `SIGNING_KEY_ALIAS`, `SIGNING_KEY_PASSWORD` | (opcjonalnie) hasła do klucza |
+
+> **Ważne o podpisie:** bez własnego klucza każdy build jest podpisany losowym kluczem debug,
+> więc nowej wersji nie da się zainstalować „na” starą (trzeba odinstalować). Własny klucz zrób raz:
+>
+> ```bash
+> keytool -genkeypair -v -keystore release.jks -alias pszczoly -keyalg RSA -keysize 2048 -validity 10000
+> base64 -w0 release.jks > release.jks.b64   # zawartość wklej jako SIGNING_KEYSTORE_BASE64
+> ```
+> Pliku `release.jks` nie dodawaj do repozytorium i zachowaj kopię.
+
+## Serwer ostrzeżeń (Supabase, darmowy plan)
+
+Żeby zgłoszenia widzieli inni pszczelarze, potrzebna jest wspólna baza:
+
+1. Załóż konto na [supabase.com](https://supabase.com) i nowy projekt (region np. Frankfurt).
+2. **SQL Editor → New query** → wklej całą zawartość `supabase/schema.sql` → **Run**.
+3. **Project Settings → API**: skopiuj *Project URL* i klucz publiczny.
+4. Wpisz je jako sekrety `SUPABASE_URL` / `SUPABASE_KEY` (zostaną wbudowane w APK)
+   **albo** wpisz w aplikacji: *Ustawienia → Serwer ostrzeżeń* i naciśnij „Sprawdź”.
+
+Co zabezpiecza schemat:
+- tylko odczyt zgłoszeń z ostatnich 365 dni i dodawanie nowych, bez edycji;
+- identyfikator urządzenia (losowy UUID instalacji) jest **niewidoczny** dla innych;
+- limit 5 zgłoszeń na dobę z jednego urządzenia, serwer sam nadaje datę;
+- współrzędne przycinane do 3 miejsc po przecinku, notatka maks. 280 znaków;
+- potwierdzenia i usuwanie wyłącznie przez funkcje RPC (`confirm_report`, `delete_report`).
+
+## Uruchomienie lokalne (opcjonalnie)
+
+Android Studio (Ladybug lub nowsze) → *Open* → wskaż folder projektu → Run.
+Wymagany JDK 17. Zmienne `SUPABASE_URL` / `SUPABASE_KEY` można podać w `~/.gradle/gradle.properties`.
+
+## Technologia
+
+Kotlin · Jetpack Compose (Material 3, własne komponenty w stylu macOS) · osmdroid (OpenStreetMap) ·
+Open-Meteo (bez klucza API) · WorkManager · Supabase REST (PostgREST) · minSdk 26 (Android 8.0), targetSdk 35.
+Bez Google Play Services i bez śledzenia.
+
+## Struktura
+
+```
+app/src/main/java/pl/pszczelistraznik/app/
+├── data/        modele, Prefs, repozytoria (pogoda, zgłoszenia), lokalizacja, baza wiedzy
+├── domain/      Geo (siatka prywatności, odległości), ThreatAnalyzer (reguły pogodowe)
+├── work/        GuardianWorker – powiadomienia w tle
+└── ui/          theme, icons (własne ikony liniowe), components (styl macOS), screens
+supabase/schema.sql   – baza ostrzeżeń
+```
+
+## Zastrzeżenia
+
+Porady mają charakter informacyjny i nie zastępują lekarza weterynarii. Leki stosuj tylko
+dopuszczone do obrotu w Polsce, zgodnie z ulotką, i odnotuj w dokumentacji leczenia.
+Podejrzenie zgnilca amerykańskiego, Aethina tumida lub Tropilaelaps należy niezwłocznie
+zgłosić Powiatowemu Lekarzowi Weterynarii; obserwację szerszenia azjatyckiego — do RDOŚ
+lub w iNaturalist. Zgłoszenia w aplikacji pochodzą od użytkowników i nie są weryfikowane urzędowo.
+
+Mapa © współtwórcy OpenStreetMap (ODbL). Dane pogodowe: Open-Meteo.com (CC BY 4.0).
