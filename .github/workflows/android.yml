@@ -61,13 +61,13 @@ jobs:
       - name: Nazwa pliku
         run: |
           mkdir -p dist
-          cp app/build/outputs/apk/release/*.apk "dist/PszczeliStraznik-${{ github.run_number }}.apk"
+          cp app/build/outputs/apk/release/*.apk "dist/bzzz-${{ github.run_number }}.apk"
           ls -la dist
 
       - name: Artefakt
         uses: actions/upload-artifact@v4
         with:
-          name: PszczeliStraznik-apk
+          name: bzzz-apk
           path: dist/*.apk
           if-no-files-found: error
 
