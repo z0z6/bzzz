@@ -23,8 +23,11 @@ tryb jasny i ciemny).
 ## Kompilacja w GitHub Actions
 
 1. Utwórz repozytorium na GitHubie i wypchnij do niego zawartość tego folderu.
-2. Workflow `.github/workflows/android.yml` uruchomi się sam przy każdym `push` (albo ręcznie: **Actions → Build APK → Run workflow**).
-3. Gotowy plik APK pobierzesz z zakładki **Actions → (ostatni przebieg) → Artifacts → bzzz-apk**.
+2. Workflow `.github/workflows/build.yml` uruchomi się sam przy każdym `push` (albo ręcznie: **Actions → Build bzzz (Android + Windows) → Run workflow**) i zbuduje naraz obie wersje.
+3. Gotowe pliki pobierzesz z zakładki **Actions → (ostatni przebieg) → Artifacts**:
+   - **bzzz-android-apk** – plik `.apk` na telefon,
+   - **bzzz-windows-portable** – plik `bzzz-…-portable.exe` (działa bez instalacji).
+4. Tag `v*` (np. `v1.0.0`) publikuje oba pliki w zakładce **Releases**.
 4. Wypchnięcie tagu, np. `git tag v1.0.0 && git push --tags`, utworzy też **Release** z APK.
 
 Bez żadnych sekretów aplikacja się zbuduje i będzie działać w **trybie lokalnym**
@@ -71,7 +74,7 @@ Aplikacja okienkowa (Electron) z tymi samymi funkcjami: pulpit, mapa ostrzeżeń
 diagnoza ze zdjęcia (przeciągnij zdjęcia do okna), pogoda, choroby i porady, leki i środki, ciekawostki, linki.
 Działa w tle w zasobniku obok zegara i co 3 godziny sprawdza pogodę oraz nowe zgłoszenia (z dźwiękami bzzz).
 
-- Build: workflow **Build Windows** (`.github/workflows/desktop.yml`) → **Actions → Artifacts → bzzz-windows-portable**
+- Build: ten sam workflow `build.yml` → **Actions → Artifacts → bzzz-windows-portable**
   (plik `bzzz-…-portable.exe`, bez instalacji; dane zapisuje w folderze „bzzz - dane” obok pliku .exe).
 - Analiza zdjęć: **konto Claude** (Pro/Max – aplikacja jednym kliknięciem instaluje oficjalny Claude Code i otwiera
   logowanie) albo klucz API Claude / Gemini / OpenAI.
