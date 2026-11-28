@@ -3,8 +3,10 @@ name: Build APK
 on:
   push:
     branches: [ main, master ]
+    paths-ignore: [ 'desktop/**', '.github/workflows/desktop.yml' ]
     tags: [ 'v*' ]
   pull_request:
+    paths-ignore: [ 'desktop/**' ]
   workflow_dispatch:
 
 permissions:
@@ -24,6 +26,14 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
+
+      # Pozostałości po starej nazwie pakietu (Pszczeli Strażnik) psują kompilację – usuwamy je.
+      - name: Usunięcie starych plików
+        run: |
+          if [ -d app/src/main/java/pl/pszczelistraznik ]; then
+            echo "::warning::Usuwam stary folder app/src/main/java/pl/pszczelistraznik – skasuj go też w repozytorium."
+            rm -rf app/src/main/java/pl/pszczelistraznik
+          fi
 
       # Runner ubuntu-latest ma preinstalowane Android SDK (ANDROID_HOME).
       # Brakujące platformy / build-tools Gradle (AGP) pobierze sam.
