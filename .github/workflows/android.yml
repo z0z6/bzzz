@@ -25,8 +25,12 @@ jobs:
           distribution: temurin
           java-version: '17'
 
-      - name: Android SDK
-        uses: android-actions/setup-android@v3
+      # Runner ubuntu-latest ma preinstalowane Android SDK (ANDROID_HOME).
+      # Brakujące platformy / build-tools Gradle (AGP) pobierze sam.
+      - name: Android SDK – sprawdzenie
+        run: |
+          echo "ANDROID_HOME=$ANDROID_HOME"
+          ls "$ANDROID_HOME" || true
 
       - name: Gradle
         uses: gradle/actions/setup-gradle@v4
