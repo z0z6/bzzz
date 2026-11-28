@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- cień komórki plastra -->
+    <path
+        android:fillColor="#26000000"
+        android:pathData="M54,32 L74.8,44 L74.8,68 L54,80 L33.2,68 L33.2,44 Z" />
+    <!-- komórka plastra -->
+    <path
+        android:fillColor="#FFFFFBF2"
+        android:pathData="M54,30 L74.8,42 L74.8,66 L54,78 L33.2,66 L33.2,42 Z" />
+    <!-- skrzydła -->
+    <path
+        android:fillColor="#FFDCEBFA"
+        android:strokeColor="#FF2B2118"
+        android:strokeWidth="1.6"
+        android:strokeLineJoin="round"
+        android:pathData="M50,51 C42,49 38,42 42,40 C45.5,38.5 49,44 51.5,49.5 Z" />
+    <path
+        android:fillColor="#FFDCEBFA"
+        android:strokeColor="#FF2B2118"
+        android:strokeWidth="1.6"
+        android:strokeLineJoin="round"
+        android:pathData="M58,51 C66,49 70,42 66,40 C62.5,38.5 59,44 56.5,49.5 Z" />
+    <!-- odwłok -->
+    <path
+        android:fillColor="#FF2B2118"
+        android:pathData="M54,48.5 a7,9.5 0 1,1 0,19 a7,9.5 0 1,1 0,-19 z" />
+    <path
+        android:strokeColor="#FFF6A623"
+        android:strokeWidth="2.6"
+        android:pathData="M47.6,55 L60.4,55 M47.3,61 L60.7,61" />
+    <!-- głowa i czułki -->
+    <path
+        android:fillColor="#FF2B2118"
+        android:pathData="M54,43 a3.5,3.5 0 1,1 0,7 a3.5,3.5 0 1,1 0,-7 z" />
+    <path
+        android:strokeColor="#FF2B2118"
+        android:strokeWidth="1.6"
+        android:strokeLineCap="round"
+        android:pathData="M52.5,43.5 L50,39.5 M55.5,43.5 L58,39.5 M54,67.5 L54,70.5" />
+</vector>
