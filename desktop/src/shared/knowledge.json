@@ -1,0 +1,1532 @@
+{
+ "_source": "Wygenerowano automatycznie z kodu Android (desktop/tools/kotlin2json.py) – nie edytuj ręcznie.",
+ "categories": {
+  "PARASITE": "Pasożyt",
+  "BACTERIAL": "Choroba bakteryjna",
+  "FUNGAL": "Choroba grzybicza",
+  "VIRAL": "Choroba wirusowa",
+  "PEST": "Szkodnik",
+  "PREDATOR": "Drapieżnik inwazyjny",
+  "TOXIC": "Zatrucie",
+  "OTHER": "Inne"
+ },
+ "diseases": [
+  {
+   "id": "VARROA",
+   "shortName": "Warroza",
+   "latin": "Varroa destructor",
+   "category": "PARASITE",
+   "color": "#FF3B30",
+   "notifiable": false,
+   "summary": "Najgroźniejszy pasożyt pszczoły miodnej. Roztocze żeruje na czerwiu i dorosłych pszczołach, przenosi wirusy (zwłaszcza DWV). Nieleczona rodzina zwykle ginie w ciągu 1–3 lat.",
+   "symptoms": [
+    "Brązowe, owalne roztocza (ok. 1,6 mm) na pszczołach i w komórkach czerwiu trutowego",
+    "Młode pszczoły ze zdeformowanymi skrzydłami i skróconym odwłokiem",
+    "Rozstrzelony czerw, nadgryzione wieczka",
+    "Wysoki osyp naturalny na wkładce dennicowej",
+    "Gwałtowne osłabienie rodziny późnym latem i jesienią"
+   ],
+   "prevention": [
+    "Monitoruj regularnie: wkładka dennicowa (osyp naturalny) albo próba cukru pudru / alkoholowa na ok. 300 pszczołach",
+    "Orientacyjny próg latem: ok. 3 roztocza na 100 pszczół – trzeba działać od razu",
+    "Wycinaj czerw trutowy z ramki pracy (maj–czerwiec)",
+    "Wykorzystuj przerwę w czerwieniu (izolacja matki, odkłady, rój sztuczny)",
+    "Stosuj dennice osiatkowane, utrzymuj silne rodziny i młode matki",
+    "Uzgadniaj terminy zabiegów z sąsiednimi pasiekami – reinwazja z okolicy niweczy leczenie"
+   ],
+   "actions": [
+    "Zabieg letni zaraz po ostatnim miodobraniu (lipiec–sierpień) – np. preparaty z kwasem mrówkowym albo tymolem; działają tylko w zakresie temperatur z ulotki",
+    "Zabieg zimowy w okresie bezczerwiowym (zwykle listopad–grudzień) – preparaty z kwasem szczawiowym",
+    "Przy wysokiej inwazji – preparaty z amitrazą (paski, odymianie) lub flumetryną; zmieniaj substancje czynne, by ograniczać oporność",
+    "Używaj wyłącznie leków dopuszczonych do obrotu w Polsce, ściśle według ulotki, nie w trakcie pożytku",
+    "Każdy zabieg wpisz do dokumentacji leczenia pasieki",
+    "Po zabiegu sprawdź skuteczność (osyp na wkładce)"
+   ],
+   "officialReport": null
+  },
+  {
+   "id": "AFB",
+   "shortName": "Zgnilec amerykański",
+   "latin": "Paenibacillus larvae",
+   "category": "BACTERIAL",
+   "color": "#AF2D2D",
+   "notifiable": true,
+   "summary": "Bardzo zaraźliwa bakteryjna choroba czerwiu zasklepionego. Przetrwalniki bakterii zachowują zakaźność przez dziesiątki lat w sprzęcie, wosku i miodzie.",
+   "symptoms": [
+    "Rozstrzelony czerw, zapadnięte, ciemne, często podziurawione wieczka",
+    "Rozkładająca się larwa tworzy brązową, ciągliwą masę – „test zapałki”: wyciąga się nitka na 1–3 cm",
+    "Zaschnięte strupy mocno przylegające do dolnej ścianki komórki",
+    "Nieprzyjemny zapach przypominający klej stolarski"
+   ],
+   "prevention": [
+    "Nie kupuj pszczół, matek ani używanego sprzętu z niepewnego źródła",
+    "Nigdy nie podkarmiaj pszczół obcym miodem",
+    "Wymieniaj co roku co najmniej 1/3 plastrów",
+    "Zapobiegaj rabunkom, zwężaj wylotki w okresach bezpożytkowych",
+    "Dezynfekuj sprzęt (opalanie palnikiem), utrzymuj silne rodziny",
+    "Okresowo badaj osyp zimowy lub miód na obecność przetrwalników"
+   ],
+   "actions": [
+    "Nie lecz samodzielnie – stosowanie antybiotyków u pszczół jest niedozwolone",
+    "Nie przenoś rodzin, plastrów, miodu ani sprzętu z pasieki",
+    "Zamknij dostęp do porażonych uli, ogranicz rabunki",
+    "Dalsze postępowanie (przesiedlenie, spalenie, dezynfekcję) określa Powiatowy Lekarz Weterynarii"
+   ],
+   "officialReport": "Choroba zwalczana z urzędu. Już samo PODEJRZENIE należy niezwłocznie zgłosić Powiatowemu Lekarzowi Weterynarii. Brak zgłoszenia jest karany."
+  },
+  {
+   "id": "EFB",
+   "shortName": "Zgnilec europejski",
+   "latin": "Melissococcus plutonius",
+   "category": "BACTERIAL",
+   "color": "#D9534F",
+   "notifiable": false,
+   "summary": "Bakteryjna choroba czerwiu otwartego. Często nasila się wiosną przy niedoborze pokarmu i pyłku lub w osłabionych rodzinach.",
+   "symptoms": [
+    "Larwy giną przed zasklepieniem, są skręcone, przesunięte w komórce",
+    "Barwa larw zmienia się z perłowobiałej na żółtą, potem brązową",
+    "Widoczne białe tchawki, kwaśny zapach",
+    "Masa rozkładowa słabo ciągliwa (w odróżnieniu od zgnilca amerykańskiego)"
+   ],
+   "prevention": [
+    "Utrzymuj silne rodziny z młodymi matkami",
+    "Zapewnij pożytek pyłkowy i zapasy wiosną",
+    "Regularnie wymieniaj plastry, dbaj o higienę sprzętu"
+   ],
+   "actions": [
+    "Objawy łatwo pomylić ze zgnilcem amerykańskim – skonsultuj się z lekarzem weterynarii i oddaj próbkę do badania",
+    "Usuń najbardziej porażone plastry z czerwiem",
+    "Rozważ przesiedlenie rodziny na nową węzę (metoda strząsania) i wymianę matki",
+    "Wzmocnij rodzinę, zapewnij pokarm"
+   ],
+   "officialReport": null
+  },
+  {
+   "id": "NOSEMA",
+   "shortName": "Nosemoza",
+   "latin": "Vairimorpha (Nosema) apis / ceranae",
+   "category": "FUNGAL",
+   "color": "#AF52DE",
+   "notifiable": false,
+   "summary": "Choroba pszczół dorosłych wywoływana przez mikrosporydia (Vairimorpha/Nosema apis i ceranae). Skraca życie pszczół i hamuje wiosenny rozwój.",
+   "symptoms": [
+    "Biegunka: ślady kału na ramkach, wylotku i przedniej ściance ula (zwłaszcza N. apis)",
+    "Osłabienie rodziny wiosną, wolny rozwój, osyp zimowy",
+    "N. ceranae często przebiega bez biegunki – potrzebne badanie mikroskopowe",
+    "Rozpoznanie pewne: badanie laboratoryjne ok. 30–60 pszczół zbieraczek"
+   ],
+   "prevention": [
+    "Dobre zapasy zimowe – unikaj zimowania na miodzie spadziowym",
+    "Suche, osłonięte, nasłonecznione stanowisko pasieki",
+    "Wymiana plastrów i dezynfekcja (np. opary kwasu octowego w przechowalni, z zachowaniem BHP)",
+    "Młode matki, ograniczanie stresu (częste przeglądy w chłodzie)"
+   ],
+   "actions": [
+    "W UE brak zarejestrowanych leków przeciw nosemozie – podstawą jest profilaktyka",
+    "Przesiedl rodzinę na czyste, zdezynfekowane plastry",
+    "Słabe, porażone rodziny łącz z silnymi dopiero po potwierdzeniu, że silna jest zdrowa",
+    "Zapewnij wiosną pokarm białkowy (pyłek)"
+   ],
+   "officialReport": null
+  },
+  {
+   "id": "CHALKBROOD",
+   "shortName": "Grzybica wapienna",
+   "latin": "Ascosphaera apis",
+   "category": "FUNGAL",
+   "color": "#8E8E93",
+   "notifiable": false,
+   "summary": "Grzybicza choroba czerwiu. Sprzyja jej wilgoć, chłód i słabe rodziny.",
+   "symptoms": [
+    "„Mumie” larw – twarde, białe lub szaroczarne, przypominające kawałki kredy",
+    "Mumie w komórkach, na dennicy i przed wylotkiem",
+    "Rozstrzelony czerw"
+   ],
+   "prevention": [
+    "Suche, przewiewne stanowisko, dobra wentylacja ula",
+    "Silne rodziny, ocieplenie gniazda wiosną",
+    "Matki z linii o dobrym zachowaniu higienicznym"
+   ],
+   "actions": [
+    "Usuń mocno porażone plastry, oczyść dennicę",
+    "Wymień matkę na pochodzącą z rodziny odpornej",
+    "Popraw wentylację i warunki stanowiska"
+   ],
+   "officialReport": null
+  },
+  {
+   "id": "ACARAPIS",
+   "shortName": "Akarapidoza",
+   "latin": "Acarapis woodi",
+   "category": "PARASITE",
+   "color": "#FF9500",
+   "notifiable": false,
+   "summary": "Roztocz (świdraczek) żyjący w tchawkach pszczół dorosłych. Choroba zwykle ujawnia się wiosną.",
+   "symptoms": [
+    "Pszczoły pełzające przed ulem, niezdolne do lotu",
+    "Rozstawione skrzydła (w kształcie litery K)",
+    "Rozpoznanie wymaga badania laboratoryjnego tchawek"
+   ],
+   "prevention": [
+    "Silne rodziny, młode matki",
+    "Unikaj zakupu pszczół z nieznanego źródła"
+   ],
+   "actions": [
+    "Potwierdź rozpoznanie w laboratorium",
+    "Niektóre zabiegi przeciwwarrozowe ograniczają także świdraczka – skonsultuj z lekarzem weterynarii"
+   ],
+   "officialReport": null
+  },
+  {
+   "id": "DWV",
+   "shortName": "Wirus zdeformowanych skrzydeł",
+   "latin": "Deformed wing virus (DWV)",
+   "category": "VIRAL",
+   "color": "#5856D6",
+   "notifiable": false,
+   "summary": "Wirus ściśle powiązany z warrozą – roztocze przenosi go i aktywuje. Bez kontroli warrozy staje się główną przyczyną zimowych strat.",
+   "symptoms": [
+    "Młode pszczoły z pomarszczonymi, zdeformowanymi skrzydłami",
+    "Skrócony, rozdęty odwłok, pszczoły wyrzucane z ula",
+    "Gwałtowny spadek liczebności jesienią"
+   ],
+   "prevention": [
+    "Skuteczne i terminowe zwalczanie warrozy",
+    "Zdrowe pszczoły zimowe – zabieg letni najpóźniej w sierpniu"
+   ],
+   "actions": [
+    "Brak leku na wirusa – natychmiast oceń inwazję warrozy i przeprowadź zabieg",
+    "Rozważ wymianę matki i łączenie słabych rodzin (jeśli są zdrowe)"
+   ],
+   "officialReport": null
+  },
+  {
+   "id": "CBPV",
+   "shortName": "Paraliż chroniczny",
+   "latin": "Chronic bee paralysis virus (CBPV)",
+   "category": "VIRAL",
+   "color": "#3A3A9C",
+   "notifiable": false,
+   "summary": "Wirusowa choroba pszczół dorosłych, często masowa w okresie dużego zagęszczenia w ulu.",
+   "symptoms": [
+    "Drżące pszczoły, rozstawione skrzydła, pełzanie przed ulem",
+    "Czarne, błyszczące, pozbawione włosków pszczoły",
+    "Stosy martwych pszczół przy wylotku (objawy podobne do zatrucia!)"
+   ],
+   "prevention": [
+    "Unikaj przegęszczenia – poszerzaj gniazdo w porę",
+    "Zapewnij ciągły pożytek, nie przetrzymuj rodzin długo bez lotu"
+   ],
+   "actions": [
+    "Brak leczenia – wymień matkę, rozładuj zagęszczenie",
+    "Przy masowych objawach skonsultuj się z lekarzem weterynarii i wyklucz zatrucie"
+   ],
+   "officialReport": null
+  },
+  {
+   "id": "SACBROOD",
+   "shortName": "Choroba woreczkowa czerwiu",
+   "latin": "Sacbrood virus (SBV)",
+   "category": "VIRAL",
+   "color": "#7D7AFF",
+   "notifiable": false,
+   "summary": "Wirusowa choroba czerwiu, zwykle wiosną. Często ustępuje samoistnie przy dobrym pożytku.",
+   "symptoms": [
+    "Larwy w kształcie woreczka wypełnionego płynem, ciemne końce głowowe („łódeczki”)",
+    "Pojedyncze nadgryzione wieczka, rozstrzelony czerw"
+   ],
+   "prevention": [
+    "Silne rodziny, dobre zaopatrzenie w pyłek",
+    "Matki z rodzin odpornych"
+   ],
+   "actions": [
+    "Wzmocnij rodzinę, zapewnij pokarm",
+    "Przy uporczywych objawach wymień matkę"
+   ],
+   "officialReport": null
+  },
+  {
+   "id": "WAX_MOTH",
+   "shortName": "Barciak",
+   "latin": "Galleria mellonella / Achroia grisella",
+   "category": "PEST",
+   "color": "#A2845E",
+   "notifiable": false,
+   "summary": "Barciak większy i mniejszy niszczą plastry – szczególnie w słabych rodzinach i w przechowalni.",
+   "symptoms": [
+    "Oprzędy i chodniki w plastrach, kokony przytwierdzone do ramek",
+    "Rzędy „łysego czerwiu” (odsłonięte poczwarki)",
+    "Odchody gąsienic na dennicy"
+   ],
+   "prevention": [
+    "Utrzymuj tylko silne rodziny, nie dawaj im więcej plastrów, niż obsiadają",
+    "Przechowuj plastry w chłodnym, jasnym, przewiewnym miejscu",
+    "Mrożenie plastrów (co najmniej 24 h) zabija wszystkie stadia",
+    "Regularnie przetapiaj stare plastry"
+   ],
+   "actions": [
+    "Usuń i przetop zniszczone plastry",
+    "Zabezpiecz przechowalnię (np. opary kwasu octowego – z zachowaniem BHP)"
+   ],
+   "officialReport": null
+  },
+  {
+   "id": "AETHINA",
+   "shortName": "Mały chrząszcz ulowy",
+   "latin": "Aethina tumida",
+   "category": "PEST",
+   "color": "#1C1C1E",
+   "notifiable": true,
+   "summary": "Egzotyczny chrząszcz z Afryki, w Europie notowany na południu Włoch. Larwy niszczą plastry i powodują fermentację miodu.",
+   "symptoms": [
+    "Ciemnobrązowe lub czarne chrząszcze 5–7 mm z buławkowatymi czułkami, szybko uciekające od światła",
+    "Kremowe larwy (do ok. 1 cm) z kolcami na grzbiecie, w plastrach",
+    "Śluzowata masa, fermentujący, wyciekający miód o zapachu zgniłych pomarańczy"
+   ],
+   "prevention": [
+    "Nie sprowadzaj pszczół, matek i sprzętu z rejonów występowania",
+    "Kontroluj przesyłki matek (klateczki, pszczoły towarzyszące)"
+   ],
+   "actions": [
+    "Zabezpiecz okaz w zamkniętym pojemniku (np. w alkoholu), nie wynoś sprzętu z pasieki",
+    "Nie przemieszczaj rodzin"
+   ],
+   "officialReport": "Choroba zwalczana z urzędu – podejrzenie niezwłocznie zgłoś Powiatowemu Lekarzowi Weterynarii."
+  },
+  {
+   "id": "TROPILAELAPS",
+   "shortName": "Roztocz Tropilaelaps",
+   "latin": "Tropilaelaps spp.",
+   "category": "PARASITE",
+   "color": "#C0392B",
+   "notifiable": true,
+   "summary": "Azjatyckie roztocze pasożytujące na czerwiu – rozmnaża się szybciej niż warroza. Jego zawleczenie byłoby bardzo groźne dla pasiek w Europie.",
+   "symptoms": [
+    "Małe (ok. 1 mm), wydłużone, czerwonobrązowe roztocza szybko biegające po plastrach",
+    "Silnie rozstrzelony czerw, zdeformowane pszczoły",
+    "Uciekanie rodzin z ula"
+   ],
+   "prevention": [
+    "Nie sprowadzaj pszczół z Azji i rejonów występowania"
+   ],
+   "actions": [
+    "Zabezpiecz próbkę, nie przemieszczaj rodzin ani sprzętu"
+   ],
+   "officialReport": "Choroba zwalczana z urzędu – podejrzenie niezwłocznie zgłoś Powiatowemu Lekarzowi Weterynarii."
+  },
+  {
+   "id": "VESPA_VELUTINA",
+   "shortName": "Szerszeń azjatycki",
+   "latin": "Vespa velutina nigrithorax",
+   "category": "PREDATOR",
+   "color": "#FF9F0A",
+   "notifiable": true,
+   "summary": "Inwazyjny szerszeń żółtonogi polujący na pszczoły przed wylotkami. W październiku 2026 r. pierwsze gniazdo w Polsce znaleziono pod Krakowem – każda obserwacja jest cenna.",
+   "symptoms": [
+    "Szerszeń mniejszy od europejskiego, z ciemnym tułowiem i ciemnym odwłokiem z szerokim żółtopomarańczowym pasem",
+    "Charakterystyczne żółte końcówki nóg",
+    "Owady „zawisają” w locie przed wylotkami i chwytają powracające zbieraczki",
+    "Pszczoły przestają wylatywać (paraliż żerowania), rodzina słabnie",
+    "Kuliste gniazda – często wysoko w koronach drzew"
+   ],
+   "prevention": [
+    "Zakładaj osłony (kagańce) na wylotki, zwężaj wylotki",
+    "Utrzymuj silne rodziny",
+    "Nie wieszaj nieselektywnych pułapek – giną w nich rodzime owady"
+   ],
+   "actions": [
+    "Zrób zdjęcie owada lub gniazda i zapisz miejsce",
+    "Nie usuwaj gniazda samodzielnie",
+    "Zgłoś obserwację do Regionalnej Dyrekcji Ochrony Środowiska lub w aplikacji iNaturalist"
+   ],
+   "officialReport": "Gatunek inwazyjny – zgłoś obserwację do RDOŚ (lub GDOŚ) albo w iNaturalist."
+  },
+  {
+   "id": "POISONING",
+   "shortName": "Zatrucie pestycydami",
+   "latin": "—",
+   "category": "TOXIC",
+   "color": "#34C759",
+   "notifiable": true,
+   "summary": "Nagłe masowe upadki pszczół po zabiegach środkami ochrony roślin. Ostrzeżenie sąsiadów pozwala im zamknąć lub przenieść ule.",
+   "symptoms": [
+    "Nagle duża liczba martwych i drgających pszczół przed ulami, często w wielu ulach naraz",
+    "Pszczoły pełzające, z wysuniętym języczkiem, porażone",
+    "Związek czasowy z opryskami pól lub sadów w okolicy"
+   ],
+   "prevention": [
+    "Zgłoś lokalizację pasieki w gminie / u sołtysa i poznaj rolników z sąsiedztwa",
+    "Poproś o informowanie o planowanych zabiegach – środki szkodliwe dla pszczół stosuje się po zakończeniu ich lotów",
+    "W czasie zabiegów w pobliżu zamknij lub przenieś ule (zapewnij wentylację)"
+   ],
+   "actions": [
+    "Dokumentuj: zdjęcia, data, godzina, liczba uli, obserwowane opryski",
+    "Zbierz próbkę martwych pszczół (min. ok. 100 g), zamroź; zabezpiecz też próbki roślin",
+    "Niezwłocznie zgłoś zdarzenie do Wojewódzkiego Inspektoratu Ochrony Roślin i Nasiennictwa oraz Powiatowego Lekarza Weterynarii",
+    "Powiadom urząd gminy – pomaga w ustaleniu sprawcy i odszkodowaniu"
+   ],
+   "officialReport": "Podejrzenie zatrucia zgłoś inspekcji ochrony roślin (WIORiN) i Powiatowemu Lekarzowi Weterynarii."
+  },
+  {
+   "id": "OTHER",
+   "shortName": "Inne zagrożenie",
+   "latin": "—",
+   "category": "OTHER",
+   "color": "#636366",
+   "notifiable": false,
+   "summary": "Inne niepokojące zjawisko – opisz je krótko w notatce przy zgłoszeniu.",
+   "symptoms": [
+    "Nietypowe upadki, zachowanie pszczół lub szkodnik, którego nie ma na liście"
+   ],
+   "prevention": [
+    "Regularne przeglądy i notatki z pasieki"
+   ],
+   "actions": [
+    "W razie wątpliwości skonsultuj się z lekarzem weterynarii lub kołem pszczelarzy"
+   ],
+   "officialReport": null
+  }
+ ],
+ "calendar": [
+  {
+   "month": 1,
+   "name": "Styczeń",
+   "focus": "Spokój zimowli",
+   "tasks": [
+    "Nie otwieraj uli; wsłuchaj się w szum kłębu",
+    "Sprawdzaj drożność wylotków (śnieg, martwe pszczoły)",
+    "Chroń ule przed dzięciołami i myszami",
+    "Przygotuj ramki, węzę i plan sezonu"
+   ]
+  },
+  {
+   "month": 2,
+   "name": "Luty",
+   "focus": "Pierwszy oblot",
+   "tasks": [
+    "Obserwuj oblot oczyszczający – ślady biegunki mogą sugerować nosemozę",
+    "Oceń osyp na wkładce (martwe pszczoły, roztocza)",
+    "Zapewnij poidło w słoneczne dni"
+   ]
+  },
+  {
+   "month": 3,
+   "name": "Marzec",
+   "focus": "Pierwszy przegląd",
+   "tasks": [
+    "Szybki przegląd w ciepły dzień (≥ 12–14 °C): matka, czerw, zapasy",
+    "Ścieśnij gniazda, ociepl słabe rodziny",
+    "W razie braku zapasów podaj ciasto lub syrop",
+    "Wymień dennice na czyste"
+   ]
+  },
+  {
+   "month": 4,
+   "name": "Kwiecień",
+   "focus": "Rozwój rodzin",
+   "tasks": [
+    "Poszerzaj gniazda w miarę rozwoju",
+    "Wstaw ramkę pracy do wycinania czerwiu trutowego",
+    "Uważaj na przymrozki – nie rozszerzaj gniazda za wcześnie",
+    "Sprawdź, czy nie ma objawów zgnilca"
+   ]
+  },
+  {
+   "month": 5,
+   "name": "Maj",
+   "focus": "Nastrój rojowy",
+   "tasks": [
+    "Kontroluj mateczniki co 7–9 dni",
+    "Twórz odkłady – to także przerwa w rozwoju warrozy",
+    "Wycinaj czerw trutowy",
+    "Pierwsze miodobranie (rzepak) przed skrystalizowaniem"
+   ]
+  },
+  {
+   "month": 6,
+   "name": "Czerwiec",
+   "focus": "Główne pożytki",
+   "tasks": [
+    "Dawaj nadstawki z wyprzedzeniem",
+    "Monitoruj warrozę (cukier puder / alkohol)",
+    "Zapewnij pszczołom wodę i cień w upały"
+   ]
+  },
+  {
+   "month": 7,
+   "name": "Lipiec",
+   "focus": "Koniec pożytków",
+   "tasks": [
+    "Ostatnie miodobranie i od razu zabieg przeciwwarrozowy",
+    "Zwężaj wylotki – ryzyko rabunków",
+    "Rozpocznij podkarmianie zimowe w odpowiednim terminie"
+   ]
+  },
+  {
+   "month": 8,
+   "name": "Sierpień",
+   "focus": "Pszczoły zimowe",
+   "tasks": [
+    "Dokończ zabieg letni – teraz wychowują się pszczoły zimowe",
+    "Sprawdź skuteczność zabiegu (osyp)",
+    "Uzupełnij zapasy (ok. 15–20 kg na rodzinę wielkopolską – zależnie od ula i klimatu)",
+    "Łącz słabe rodziny"
+   ]
+  },
+  {
+   "month": 9,
+   "name": "Wrzesień",
+   "focus": "Przygotowanie do zimy",
+   "tasks": [
+    "Zakończ podkarmianie",
+    "Kontroluj inwazję warrozy i reinwazję z okolicy",
+    "Załóż osłony na wylotki (myszy, szerszenie)"
+   ]
+  },
+  {
+   "month": 10,
+   "name": "Październik",
+   "focus": "Spokój",
+   "tasks": [
+    "Ociepl ule, zapewnij wentylację",
+    "Zabezpiecz plastry w magazynie przed barciakiem",
+    "Obserwuj szerszenie przy wylotkach"
+   ]
+  },
+  {
+   "month": 11,
+   "name": "Listopad",
+   "focus": "Okres bezczerwiowy",
+   "tasks": [
+    "Gdy rodziny są bez czerwiu – zabieg kwasem szczawiowym",
+    "Wkładki dennicowe: oceń osyp po zabiegu",
+    "Nie niepokój zimującego kłębu"
+   ]
+  },
+  {
+   "month": 12,
+   "name": "Grudzień",
+   "focus": "Zimowla",
+   "tasks": [
+    "Ewentualny zabieg zimowy (jeśli nie wykonano w listopadzie)",
+    "Kontrola wylotków po opadach śniegu",
+    "Podsumuj sezon, zaplanuj wymianę matek"
+   ]
+  }
+ ],
+ "weatherAdvice": {
+  "SPRING_FROST": [
+   "Nie rozszerzaj gniazd i nie dawaj nadstawek przed przymrozkiem",
+   "Ociepl słabe rodziny (maty, ścieśnienie gniazda)",
+   "Zapewnij zapasy w pobliżu kłębu – przy chłodzie pszczoły nie przenoszą pokarmu",
+   "Po przymrozku sprawdź, czy czerw nie został wychłodzony"
+  ],
+  "HARD_FROST": [
+   "Nie otwieraj uli",
+   "Sprawdź, czy wylotki nie są zablokowane (lód, osyp)",
+   "Zadbaj o wentylację – wilgoć groźniejsza niż mróz",
+   "Słabe rodziny osłoń od wiatru"
+  ],
+  "HEAT": [
+   "Zapewnij stały dostęp do wody blisko pasieki",
+   "Ocień ule (zwłaszcza daszki), rozważ jasne malowanie daszków",
+   "Otwórz wentylację, poszerz wylotki",
+   "Nie przewoź pszczół i nie przeglądaj uli w największym upale",
+   "Nie stosuj w upale preparatów z kwasem mrówkowym ani tymolem – ryzyko strat czerwiu i matki"
+  ],
+  "WIND": [
+   "Obciąż daszki lub zepnij ule pasami",
+   "Sprawdź stabilność stojaków i podstawek",
+   "Usuń luźne przedmioty, które mogą uderzyć w ule",
+   "Po wichurze skontroluj pasiekę"
+  ],
+  "STORM": [
+   "Zabezpiecz daszki i stojaki",
+   "Nie wykonuj przeglądów przed burzą – pszczoły są wtedy drażliwe",
+   "Sprawdź pasiekę po przejściu burzy"
+  ],
+  "HAIL": [
+   "Zabezpiecz daszki i ule (pasy, obciążenie)",
+   "Grad może uszkodzić kwiaty – licz się z przerwą w pożytku",
+   "Po burzy sprawdź, czy woda nie dostała się do uli"
+  ],
+  "HEAVY_RAIN": [
+   "Sprawdź, czy pasieka nie stoi w miejscu zalewowym",
+   "Podnieś ule na wyższe podstawki, odpływ wody od uli",
+   "Upewnij się, że daszki są szczelne"
+  ],
+  "SNOW": [
+   "Oczyść wylotki z lodu i śniegu, ale nie stukaj w ule",
+   "Śnieg na daszkach izoluje – nie zrzucaj go na siłę",
+   "Osłoń wylotki przed oślepiającym słońcem odbitym od śniegu (pszczoły wylatują i giną)"
+  ],
+  "NO_FLIGHT_SPELL": [
+   "Sprawdź zapasy pokarmu – w sezonie rodzina może szybko zużyć zapasy",
+   "Przy braku zapasów podkarm (syrop lub ciasto zależnie od pory roku)",
+   "W maju–czerwcu długie zamknięcie w ulu zwiększa nastrój rojowy – obserwuj mateczniki"
+  ],
+  "WINTER_THAW": [
+   "Oblot oczyszczający jest korzystny – udrożnij wylotki",
+   "Nie rozbieraj gniazda",
+   "Obserwuj wylotek: ślady biegunki mogą sugerować nosemozę",
+   "Ociepleniu towarzyszy większe zużycie zapasów – oceń wagę ula od zewnątrz"
+  ],
+  "TREATMENT_WINDOW": [
+   "Dobry moment na zabieg letni po miodobraniu",
+   "Preparaty z kwasem mrówkowym i tymolem mają ściśle określony zakres temperatur – sprawdź ulotkę",
+   "Uzgodnij termin zabiegu z sąsiednimi pszczelarzami",
+   "Zapisz zabieg w dokumentacji leczenia pasieki"
+  ]
+ },
+ "remedyKinds": {
+  "DRUG": "Lek weterynaryjny",
+  "METHOD": "Metoda / zabieg",
+  "HYGIENE": "Higiena i dezynfekcja",
+  "SUPPORT": "Wsparcie rodziny"
+ },
+ "remedies": [
+  {
+   "name": "Apiwarol",
+   "kind": "DRUG",
+   "substance": "amitraza",
+   "form": "tabletki do odymiania",
+   "targets": [
+    "VARROA"
+   ],
+   "whenToUse": "Zabiegi wczesnowiosenne i jesienne, poza pożytkiem.",
+   "notes": "Polski preparat (Biowet Puławy). Działa na roztocze na pszczołach – nie dociera do czerwiu zasklepionego.",
+   "organic": false
+  },
+  {
+   "name": "Biowar 500",
+   "kind": "DRUG",
+   "substance": "amitraza",
+   "form": "paski do zawieszenia w gnieździe",
+   "targets": [
+    "VARROA"
+   ],
+   "whenToUse": "Długotrwały zabieg po miodobraniu (zwykle od późnego lata).",
+   "notes": "Polski preparat (Biowet Puławy). Paski usuwa się po czasie wskazanym w ulotce.",
+   "organic": false
+  },
+  {
+   "name": "Apivar",
+   "kind": "DRUG",
+   "substance": "amitraza",
+   "form": "paski",
+   "targets": [
+    "VARROA"
+   ],
+   "whenToUse": "Po ostatnim miodobraniu.",
+   "notes": "Paski działające kilka tygodni; po zabiegu oceń osyp.",
+   "organic": false
+  },
+  {
+   "name": "Bayvarol",
+   "kind": "DRUG",
+   "substance": "flumetryna",
+   "form": "paski",
+   "targets": [
+    "VARROA"
+   ],
+   "whenToUse": "Po miodobraniu.",
+   "notes": "Opisywana jest oporność roztoczy na pyretroidy – sprawdź skuteczność i rotuj substancje.",
+   "organic": false
+  },
+  {
+   "name": "PolyVar Yellow",
+   "kind": "DRUG",
+   "substance": "flumetryna",
+   "form": "taśma zakładana w wylotku",
+   "targets": [
+    "VARROA"
+   ],
+   "whenToUse": "Okres poza pożytkiem, zgodnie z ulotką.",
+   "notes": "Pszczoły ocierają się o taśmę przy wylotku. Oporność na pyretroidy – rotuj substancje.",
+   "organic": false
+  },
+  {
+   "name": "Apiguard",
+   "kind": "DRUG",
+   "substance": "tymol",
+   "form": "żel w tacce",
+   "targets": [
+    "VARROA"
+   ],
+   "whenToUse": "Latem po miodobraniu, w zakresie temperatur z ulotki.",
+   "notes": "Zwykle dwie aplikacje w odstępie. Dopuszczony w pasiekach ekologicznych.",
+   "organic": true
+  },
+  {
+   "name": "Thymovar",
+   "kind": "DRUG",
+   "substance": "tymol",
+   "form": "płytki nasączone",
+   "targets": [
+    "VARROA"
+   ],
+   "whenToUse": "Latem po miodobraniu; skuteczność zależy od temperatury.",
+   "notes": "Dopuszczony w pasiekach ekologicznych. W upale może niepokoić pszczoły.",
+   "organic": true
+  },
+  {
+   "name": "ApiLife Var",
+   "kind": "DRUG",
+   "substance": "tymol + olejki eteryczne (eukaliptol, mentol, kamfora)",
+   "form": "płytki",
+   "targets": [
+    "VARROA"
+   ],
+   "whenToUse": "Latem po miodobraniu, kilka płytek w odstępach.",
+   "notes": "Dopuszczony w pasiekach ekologicznych.",
+   "organic": true
+  },
+  {
+   "name": "Api-Bioxal",
+   "kind": "DRUG",
+   "substance": "kwas szczawiowy",
+   "form": "proszek – do skrapiania lub sublimacji",
+   "targets": [
+    "VARROA"
+   ],
+   "whenToUse": "Okres bezczerwiowy (zima) lub rój/odkład bez czerwiu zasklepionego.",
+   "notes": "Nie działa na roztocze w czerwiu zasklepionym. Przy sublimacji stosuj ochronę dróg oddechowych. Dopuszczony w pasiekach ekologicznych.",
+   "organic": true
+  },
+  {
+   "name": "Oxybee",
+   "kind": "DRUG",
+   "substance": "kwas szczawiowy + olejki eteryczne",
+   "form": "roztwór do skrapiania",
+   "targets": [
+    "VARROA"
+   ],
+   "whenToUse": "Okres bezczerwiowy.",
+   "notes": "Dopuszczony w pasiekach ekologicznych.",
+   "organic": true
+  },
+  {
+   "name": "VarroMed",
+   "kind": "DRUG",
+   "substance": "kwas mrówkowy + kwas szczawiowy",
+   "form": "roztwór do skrapiania",
+   "targets": [
+    "VARROA"
+   ],
+   "whenToUse": "Wg ulotki – także w okresach z czerwiem.",
+   "notes": "Dostępność w Polsce bywała ograniczona – sprawdź u lekarza weterynarii.",
+   "organic": true
+  },
+  {
+   "name": "Preparaty z kwasem mrówkowym (paski)",
+   "kind": "DRUG",
+   "substance": "kwas mrówkowy",
+   "form": "paski żelowe",
+   "targets": [
+    "VARROA"
+   ],
+   "whenToUse": "Latem po miodobraniu, tylko w zakresie temperatur z ulotki.",
+   "notes": "Kwas mrówkowy działa także na roztocze w czerwiu zasklepionym. W upale ryzyko strat matki i czerwiu.",
+   "organic": true
+  },
+  {
+   "name": "Ramka pracy",
+   "kind": "METHOD",
+   "substance": "—",
+   "form": "wycinanie czerwiu trutowego",
+   "targets": [
+    "VARROA"
+   ],
+   "whenToUse": "Maj–czerwiec, co ok. 7–9 dni.",
+   "notes": "Roztocze chętnie rozmnażają się w czerwiu trutowym – wycięcie zasklepionego czerwiu trutowego usuwa je z rodziny.",
+   "organic": false
+  },
+  {
+   "name": "Przerwa w czerwieniu",
+   "kind": "METHOD",
+   "substance": "—",
+   "form": "izolator matki, odkład, rój sztuczny",
+   "targets": [
+    "VARROA"
+   ],
+   "whenToUse": "Latem, po pożytku.",
+   "notes": "Brak czerwiu zasklepionego sprawia, że zabieg kwasem szczawiowym działa na prawie wszystkie roztocze.",
+   "organic": false
+  },
+  {
+   "name": "Monitoring osypu",
+   "kind": "METHOD",
+   "substance": "—",
+   "form": "wkładka dennicowa, próba cukru pudru lub alkoholowa",
+   "targets": [
+    "VARROA"
+   ],
+   "whenToUse": "Od wiosny do jesieni, regularnie.",
+   "notes": "Orientacyjnie: latem ok. 3 roztocza na 100 pszczół oznacza potrzebę pilnego działania.",
+   "organic": false
+  },
+  {
+   "name": "Przesiedlenie na węzę (strząsanie)",
+   "kind": "METHOD",
+   "substance": "—",
+   "form": "przeniesienie pszczół na nowe ramki",
+   "targets": [
+    "EFB",
+    "NOSEMA",
+    "CHALKBROOD"
+   ],
+   "whenToUse": "W sezonie, przy pożytku.",
+   "notes": "Usuwa z rodziny skażone plastry. Przy zgnilcu amerykańskim decyzję podejmuje wyłącznie Powiatowy Lekarz Weterynarii.",
+   "organic": false
+  },
+  {
+   "name": "Wymiana matki",
+   "kind": "METHOD",
+   "substance": "—",
+   "form": "matka z linii o dobrym zachowaniu higienicznym",
+   "targets": [
+    "CHALKBROOD",
+    "SACBROOD",
+    "EFB",
+    "DWV",
+    "CBPV"
+   ],
+   "whenToUse": "Sezon, najlepiej z pewnej hodowli.",
+   "notes": "Pszczoły higieniczne szybciej usuwają chory czerw.",
+   "organic": false
+  },
+  {
+   "name": "Osłony wylotków",
+   "kind": "METHOD",
+   "substance": "—",
+   "form": "kagańce, zwężki",
+   "targets": [
+    "VESPA_VELUTINA"
+   ],
+   "whenToUse": "Od lata do jesieni.",
+   "notes": "Utrudniają polowanie szerszeni. Nie stosuj nieselektywnych pułapek.",
+   "organic": false
+  },
+  {
+   "name": "Opalanie palnikiem",
+   "kind": "HYGIENE",
+   "substance": "—",
+   "form": "korpusy, dennice, ramki drewniane",
+   "targets": [
+    "EFB",
+    "NOSEMA",
+    "CHALKBROOD",
+    "WAX_MOTH"
+   ],
+   "whenToUse": "Przy każdej wymianie sprzętu.",
+   "notes": "Przy zgnilcu amerykańskim sposób dezynfekcji wskazuje Powiatowy Lekarz Weterynarii.",
+   "organic": false
+  },
+  {
+   "name": "Opary kwasu octowego",
+   "kind": "HYGIENE",
+   "substance": "kwas octowy 80%",
+   "form": "odkażanie przechowywanych plastrów",
+   "targets": [
+    "NOSEMA",
+    "WAX_MOTH"
+   ],
+   "whenToUse": "Po sezonie, w szczelnym magazynie.",
+   "notes": "Substancja żrąca – rękawice, okulary, wietrzenie. Plastry przewietrz przed użyciem.",
+   "organic": false
+  },
+  {
+   "name": "Mrożenie plastrów",
+   "kind": "HYGIENE",
+   "substance": "—",
+   "form": "zamrażarka",
+   "targets": [
+    "WAX_MOTH"
+   ],
+   "whenToUse": "Przed przechowaniem plastrów.",
+   "notes": "Co najmniej 24 h – zabija wszystkie stadia barciaka.",
+   "organic": false
+  },
+  {
+   "name": "Regularna wymiana plastrów",
+   "kind": "HYGIENE",
+   "substance": "—",
+   "form": "min. 1/3 plastrów rocznie",
+   "targets": [
+    "AFB",
+    "EFB",
+    "NOSEMA",
+    "CHALKBROOD"
+   ],
+   "whenToUse": "Każdy sezon.",
+   "notes": "Stare, ciemne plastry gromadzą zarodniki i przetrwalniki.",
+   "organic": false
+  },
+  {
+   "name": "Podkarmianie",
+   "kind": "SUPPORT",
+   "substance": "syrop cukrowy / ciasto",
+   "form": "podkarmiaczka",
+   "targets": [
+    "NOSEMA",
+    "EFB",
+    "CBPV"
+   ],
+   "whenToUse": "Przy braku zapasów, po pożytku, przed zimą.",
+   "notes": "Nigdy nie podawaj obcego miodu – to droga zawleczenia zgnilca.",
+   "organic": false
+  },
+  {
+   "name": "Dobre stanowisko",
+   "kind": "SUPPORT",
+   "substance": "—",
+   "form": "suche, osłonięte od wiatru, nasłonecznione",
+   "targets": [
+    "NOSEMA",
+    "CHALKBROOD"
+   ],
+   "whenToUse": "Przy zakładaniu lub przenoszeniu pasieki.",
+   "notes": "Wilgoć i chłód sprzyjają grzybicom i nosemozie.",
+   "organic": false
+  }
+ ],
+ "noDrugNote": {
+  "AFB": "Brak leczenia – antybiotyków u pszczół stosować nie wolno. Zgłoś podejrzenie Powiatowemu Lekarzowi Weterynarii; on decyduje o postępowaniu.",
+  "EFB": "Brak zarejestrowanych leków. Podstawą są wzmocnienie rodziny, wymiana plastrów i matki.",
+  "NOSEMA": "W UE brak zarejestrowanych leków przeciw nosemozie – podstawą jest profilaktyka i higiena.",
+  "CHALKBROOD": "Brak leków – pomaga poprawa warunków w ulu i wymiana matki.",
+  "SACBROOD": "Brak leków – pomaga poprawa warunków w ulu i wymiana matki.",
+  "DWV": "Na wirusy nie ma leków – zwalczaj warrozę i wzmacniaj rodziny.",
+  "CBPV": "Na wirusy nie ma leków – zwalczaj warrozę i wzmacniaj rodziny.",
+  "AETHINA": "Postępowanie określa Inspekcja Weterynaryjna – nie lecz samodzielnie.",
+  "TROPILAELAPS": "Postępowanie określa Inspekcja Weterynaryjna – nie lecz samodzielnie.",
+  "POISONING": "Brak antidotum – zabezpiecz próbki i zgłoś zdarzenie inspekcji.",
+  "VESPA_VELUTINA": "Nie usuwaj gniazda samodzielnie – zgłoś je do RDOŚ.",
+  "else": null
+ },
+ "facts": [
+  {
+   "title": "Krótkie lato, długa zima",
+   "text": "Robotnica wylęgła w sezonie żyje zwykle 5–6 tygodni. Pszczoły zimowe, wychowane późnym latem, potrafią przeżyć kilka miesięcy – aż do wiosny.",
+   "tag": "Biologia"
+  },
+  {
+   "title": "Królowa składania jaj",
+   "text": "W szczycie sezonu matka może złożyć nawet ok. 2000 jaj na dobę – więcej, niż sama waży.",
+   "tag": "Biologia"
+  },
+  {
+   "title": "16 – 21 – 24",
+   "text": "Tyle dni trwa rozwój od jaja do dorosłego owada: matki 16, robotnicy 21, a trutnia 24 dni.",
+   "tag": "Biologia"
+  },
+  {
+   "title": "Truteń bez żądła",
+   "text": "Trutnie nie mają żądła i nie zbierają pokarmu. Ich zadaniem jest unasiennienie młodych matek z innych rodzin.",
+   "tag": "Biologia"
+  },
+  {
+   "title": "Odkrycie z Dolnego Śląska",
+   "text": "To, że trutnie rozwijają się z niezapłodnionych jaj (partenogeneza), opisał w XIX wieku śląski pszczelarz ks. Jan Dzierżon.",
+   "tag": "Historia"
+  },
+  {
+   "title": "Taniec, który dał Nobla",
+   "text": "Zbieraczki przekazują położenie pożytku tańcem werbunkowym. Za odczytanie tego „języka” Karl von Frisch otrzymał w 1973 r. Nagrodę Nobla.",
+   "tag": "Nauka"
+  },
+  {
+   "title": "Pięć oczu",
+   "text": "Pszczoła ma dwoje oczu złożonych i trzy przyoczka na czubku głowy, które pomagają w orientacji według światła.",
+   "tag": "Biologia"
+  },
+  {
+   "title": "Świat w ultrafiolecie",
+   "text": "Pszczoły widzą ultrafiolet, ale nie odróżniają czerwieni. Wiele kwiatów ma niewidoczne dla nas wzory UV, które prowadzą owady do nektaru.",
+   "tag": "Nauka"
+  },
+  {
+   "title": "Własny inkubator",
+   "text": "W gnieździe z czerwiem pszczoły utrzymują ok. 34–35 °C – niezależnie od pogody na zewnątrz.",
+   "tag": "Biologia"
+  },
+  {
+   "title": "Ogrzewanie drżeniem",
+   "text": "Zimą pszczoły tworzą kłąb i ogrzewają go, drżąc mięśniami skrzydłowymi bez poruszania skrzydłami. Nie ogrzewają ula, tylko siebie nawzajem.",
+   "tag": "Biologia"
+  },
+  {
+   "title": "Geniusz sześciokąta",
+   "text": "Sześciokątne komórki pozwalają zbudować plaster o największej pojemności przy najmniejszym zużyciu wosku.",
+   "tag": "Nauka"
+  },
+  {
+   "title": "Wosk z odwłoka",
+   "text": "Wosk wydzielają gruczoły woskowe na spodzie odwłoka młodych robotnic – w postaci cieniutkich łuseczek.",
+   "tag": "Biologia"
+  },
+  {
+   "title": "Mniej wody, dłuższa trwałość",
+   "text": "Większość miodów może zawierać najwyżej 20% wody (wrzosowy – 23%). Niska wilgotność i kwaśny odczyn sprawiają, że miód jest bardzo trwały.",
+   "tag": "Miód"
+  },
+  {
+   "title": "Krystalizacja to dobra wiadomość",
+   "text": "Krystalizacja jest naturalna. Miód rzepakowy krystalizuje już po kilku dniach–tygodniach, akacjowy – bardzo powoli.",
+   "tag": "Miód"
+  },
+  {
+   "title": "Miód nie tylko z kwiatów",
+   "text": "Miód spadziowy powstaje ze spadzi – słodkiej wydzieliny mszyc i czerwców żerujących na drzewach iglastych i liściastych.",
+   "tag": "Miód"
+  },
+  {
+   "title": "Polskie miody pod ochroną UE",
+   "text": "Unijną ochronę nazwy mają m.in.: miód wrzosowy z Borów Dolnośląskich, podkarpacki miód spadziowy, miód spadziowy z Beskidu Wyspowego, miód drahimski i miód kurpiowski.",
+   "tag": "Miód"
+  },
+  {
+   "title": "Trójniak, dwójniak, półtorak",
+   "text": "Nazwy miodów pitnych pochodzą od proporcji miodu do wody. Polskie miody pitne mają w UE status Gwarantowanej Tradycyjnej Specjalności.",
+   "tag": "Tradycja"
+  },
+  {
+   "title": "Obnóża",
+   "text": "Pyłek – główne źródło białka – pszczoły przynoszą w „koszyczkach” na tylnych nogach jako kolorowe grudki zwane obnóżami.",
+   "tag": "Biologia"
+  },
+  {
+   "title": "Kit na wszystko",
+   "text": "Propolis służy do uszczelniania ula. Pszczoły „balsamują” nim też intruzów zbyt dużych, by wynieść je z ula, np. martwą mysz.",
+   "tag": "Biologia"
+  },
+  {
+   "title": "Pokarm królewski",
+   "text": "Mleczko pszczele wytwarzają gruczoły gardzielowe młodych robotnic. Larwa przyszłej matki jest nim karmiona przez cały rozwój.",
+   "tag": "Biologia"
+  },
+  {
+   "title": "Zapas na całe życie",
+   "text": "Podczas lotów godowych matka łączy się z kilkunastoma trutniami i gromadzi nasienie wystarczające na kilka lat czerwienia.",
+   "tag": "Biologia"
+  },
+  {
+   "title": "Rójka",
+   "text": "Rójka to naturalny sposób rozmnażania rodzin: stara matka wylatuje z częścią pszczół, a w ulu wygryza się nowa.",
+   "tag": "Biologia"
+  },
+  {
+   "title": "Kariera od środka",
+   "text": "Młoda robotnica najpierw czyści komórki, karmi larwy, buduje plastry i pilnuje wylotka. Po ok. trzech tygodniach zostaje zbieraczką.",
+   "tag": "Biologia"
+  },
+  {
+   "title": "Klimatyzacja",
+   "text": "W upał pszczoły przynoszą wodę i wachlują skrzydłami przy wylotku – parowanie chłodzi gniazdo, a przy okazji odparowuje wodę z nektaru.",
+   "tag": "Biologia"
+  },
+  {
+   "title": "Strażniczki i zapach",
+   "text": "Strażniczki przy wylotku rozpoznają współlokatorki po zapachu. Obce pszczoły, zwłaszcza rabusie, są zatrzymywane.",
+   "tag": "Biologia"
+  },
+  {
+   "title": "Substancja mateczna",
+   "text": "Feromony matki utrzymują spójność rodziny i hamują rozwój jajników robotnic. Gdy matki brak, rodzina zauważa to w ciągu kilku godzin.",
+   "tag": "Biologia"
+  },
+  {
+   "title": "Żądło z zadziorami",
+   "text": "Żądło robotnicy ma zadziory – po użądleniu ssaka zostaje w skórze i pszczoła ginie. Matka ma gładkie żądło i może żądlić wielokrotnie.",
+   "tag": "Biologia"
+  },
+  {
+   "title": "Pszczele uczenie się",
+   "text": "Pszczoły szybko uczą się kojarzyć zapach z nagrodą – w laboratoriach wykorzystuje się to w badaniach pamięci i uczenia.",
+   "tag": "Nauka"
+  },
+  {
+   "title": "Prędkość lotu",
+   "text": "Pszczoła lata z prędkością ok. 25 km/h, a jej skrzydła wykonują ponad 200 uderzeń na sekundę – stąd charakterystyczne „bzzz”.",
+   "tag": "Biologia"
+  },
+  {
+   "title": "Zasięg lotów",
+   "text": "Zbieraczki latają zwykle do 2–3 km od ula, a przy braku pożytku – kilka kilometrów dalej.",
+   "tag": "Biologia"
+  },
+  {
+   "title": "Pierwszy ul ramowy",
+   "text": "Ul z ruchomymi ramkami jako pierwszy skonstruował Piotr Prokopowicz (1814). Kilkadziesiąt lat później Lorenzo Langstroth opisał „odstęp pszczeli”.",
+   "tag": "Historia"
+  },
+  {
+   "title": "Odstęp pszczeli",
+   "text": "Szczeliny ok. 6–9 mm pszczoły zostawiają wolne – mniejsze zakitowują, większe zabudowują. Na tej zasadzie działa każdy nowoczesny ul.",
+   "tag": "Pszczelarstwo"
+  },
+  {
+   "title": "Bartnictwo w UNESCO",
+   "text": "W 2020 r. bartnictwo – dawne pszczelarstwo w dziuplach drzew – wpisano na listę niematerialnego dziedzictwa UNESCO (wniosek Polski i Białorusi).",
+   "tag": "Tradycja"
+  },
+  {
+   "title": "20 maja",
+   "text": "Światowy Dzień Pszczół ustanowiła ONZ z inicjatywy Słowenii. Data to rocznica urodzin Antona Janšy, pioniera nowoczesnego pszczelarstwa.",
+   "tag": "Tradycja"
+  },
+  {
+   "title": "Nasza rodzima pszczoła",
+   "text": "Pszczoła środkowoeuropejska (Apis mellifera mellifera) to rasa rodzima dla Polski. Jej lokalne linie, np. augustowska i kampinoska, objęte są programem ochrony zasobów genetycznych.",
+   "tag": "Pszczelarstwo"
+  },
+  {
+   "title": "Popularne ule w Polsce",
+   "text": "W polskich pasiekach najczęściej spotyka się ule wielkopolskie, Dadant i warszawskie poszerzane – różnią się wymiarem ramki.",
+   "tag": "Pszczelarstwo"
+  },
+  {
+   "title": "Zapylanie to plon",
+   "text": "Obecność pszczół na plantacji rzepaku może zwiększyć plon nawet o ok. 30%. Pszczoły zapylają też sady, truskawki i gryki.",
+   "tag": "Rolnictwo"
+  },
+  {
+   "title": "Skąd przybyła warroza",
+   "text": "Pierwotnym żywicielem dręcza pszczelego jest pszczoła wschodnia (Apis cerana). Po przejściu na pszczołę miodną roztocz rozprzestrzenił się po świecie, w Polsce – w latach 80. XX wieku.",
+   "tag": "Choroby"
+  },
+  {
+   "title": "Kula ciepła",
+   "text": "Pszczoły wschodnie, a w pewnym stopniu także nasze, potrafią zabić szerszenia, oblepiając go kulą i podnosząc temperaturę ponad jego próg przeżycia.",
+   "tag": "Nauka"
+  },
+  {
+   "title": "Wole miodowe",
+   "text": "Zbieraczka przenosi nektar w wolu miodowym – jednorazowo kilkadziesiąt miligramów. Na 1 kg miodu potrzeba wielu tysięcy lotów.",
+   "tag": "Miód"
+  },
+  {
+   "title": "Pszczoły liczą",
+   "text": "W badaniach pszczoły potrafiły odróżniać niewielkie liczby elementów i uczyć się pojęć „więcej” i „mniej”.",
+   "tag": "Nauka"
+  },
+  {
+   "title": "Czyszczący oblot",
+   "text": "Pszczoły nie wypróżniają się w ulu. Zimą czekają na ciepły dzień na oblot oczyszczający – plamy na śniegu przed ulem to dobry znak.",
+   "tag": "Pszczelarstwo"
+  }
+ ],
+ "links": [
+  {
+   "title": "Główny Inspektorat Weterynarii",
+   "description": "Komunikaty o chorobach, przepisy, kontakty do powiatowych lekarzy weterynarii",
+   "url": "https://www.wetgiw.gov.pl",
+   "group": "Urzędy i zgłoszenia"
+  },
+  {
+   "title": "Rejestr produktów leczniczych",
+   "description": "Aktualnie dopuszczone leki: Rodzaj produktu → weterynaryjne, gatunek → pszczoła",
+   "url": "https://rejestry.ezdrowie.gov.pl/rpl/search/public",
+   "group": "Urzędy i zgłoszenia"
+  },
+  {
+   "title": "Inspekcja Ochrony Roślin (PIORiN)",
+   "description": "Zgłaszanie podejrzenia zatrucia pszczół środkami ochrony roślin – wojewódzkie inspektoraty",
+   "url": "https://piorin.gov.pl",
+   "group": "Urzędy i zgłoszenia"
+  },
+  {
+   "title": "GDOŚ – gatunki inwazyjne",
+   "description": "Lista gatunków obcych, m.in. szerszeń azjatycki (Vespa velutina)",
+   "url": "https://www.gov.pl/web/gdos/lista-igo-stwarzajacych-zagrozenie-dla-uniipolski",
+   "group": "Urzędy i zgłoszenia"
+  },
+  {
+   "title": "iNaturalist",
+   "description": "Zgłaszanie obserwacji szerszenia azjatyckiego i innych gatunków",
+   "url": "https://www.inaturalist.org",
+   "group": "Urzędy i zgłoszenia"
+  },
+  {
+   "title": "ARiMR",
+   "description": "Wsparcie i dopłaty dla pszczelarzy, Platforma Usług Elektronicznych",
+   "url": "https://www.gov.pl/web/arimr",
+   "group": "Urzędy i zgłoszenia"
+  },
+  {
+   "title": "PIWet-PIB w Puławach",
+   "description": "Państwowy Instytut Weterynaryjny – badania, instrukcje pobierania próbek (np. przy zatruciach)",
+   "url": "https://www.piwet.pulawy.pl",
+   "group": "Nauka i diagnostyka"
+  },
+  {
+   "title": "Instytut Ogrodnictwa – PIB",
+   "description": "Zakład Pszczelnictwa w Puławach: badania, poradniki, szkolenia",
+   "url": "https://www.inhort.pl",
+   "group": "Nauka i diagnostyka"
+  },
+  {
+   "title": "EFSA – zdrowie pszczół",
+   "description": "Europejski Urząd ds. Bezpieczeństwa Żywności: raporty o zdrowiu pszczół",
+   "url": "https://www.efsa.europa.eu/en/topics/topic/bee-health",
+   "group": "Nauka i diagnostyka"
+  },
+  {
+   "title": "Polski Związek Pszczelarski",
+   "description": "Ogólnopolska organizacja pszczelarzy",
+   "url": "https://www.zwiazek-pszczelarski.pl",
+   "group": "Społeczność i wiedza"
+  },
+  {
+   "title": "Portal Pszczelarski",
+   "description": "Aktualności, porady i artykuły dla pszczelarzy",
+   "url": "https://www.portalpszczelarski.pl",
+   "group": "Społeczność i wiedza"
+  },
+  {
+   "title": "Pasieka24",
+   "description": "Portal i biblioteczka pszczelarza, m.in. kompendium o warrozie",
+   "url": "https://www.pasieka24.pl",
+   "group": "Społeczność i wiedza"
+  },
+  {
+   "title": "IMGW – ostrzeżenia meteo",
+   "description": "Oficjalne ostrzeżenia meteorologiczne dla Polski",
+   "url": "https://meteo.imgw.pl",
+   "group": "Pogoda"
+  },
+  {
+   "title": "Open-Meteo",
+   "description": "Źródło prognozy używanej w aplikacji",
+   "url": "https://open-meteo.com",
+   "group": "Pogoda"
+  }
+ ],
+ "symptomGroups": [
+  {
+   "title": "Czerw",
+   "hint": "Wyjmij plaster z czerwiem i obejrzyj go pod światło",
+   "items": [
+    {
+     "id": "brood_ok",
+     "label": "Czerw zwarty, larwy perłowobiałe, wieczka wypukłe",
+     "weights": {
+      "AFB": -2.5,
+      "EFB": -2.0,
+      "SACBROOD": -1.5,
+      "CHALKBROOD": -1.5,
+      "VARROA": -0.5,
+      "TROPILAELAPS": -1.0
+     }
+    },
+    {
+     "id": "brood_spotty",
+     "label": "Czerw rozstrzelony (dużo pustych komórek między zasklepionymi)",
+     "weights": {
+      "AFB": 1.0,
+      "EFB": 1.0,
+      "VARROA": 1.0,
+      "SACBROOD": 0.7,
+      "CHALKBROOD": 0.7,
+      "TROPILAELAPS": 1.0,
+      "DWV": 0.5
+     }
+    },
+    {
+     "id": "caps_sunken",
+     "label": "Wieczka zapadnięte, ciemniejsze, z dziurkami",
+     "weights": {
+      "AFB": 3.0,
+      "SACBROOD": 0.7,
+      "VARROA": 0.3
+     }
+    },
+    {
+     "id": "ropy",
+     "label": "Test zapałki: masa w komórce ciągnie się brązową nitką (1–3 cm)",
+     "weights": {
+      "AFB": 5.0,
+      "EFB": 0.5
+     }
+    },
+    {
+     "id": "scales",
+     "label": "Ciemne strupy mocno przyklejone do dolnej ścianki komórki",
+     "weights": {
+      "AFB": 3.0,
+      "EFB": 0.5
+     }
+    },
+    {
+     "id": "twisted",
+     "label": "Larwy w czerwiu otwartym skręcone, żółte lub brązowe, giną przed zasklepieniem",
+     "weights": {
+      "EFB": 4.0,
+      "SACBROOD": 0.5
+     }
+    },
+    {
+     "id": "sac",
+     "label": "Larwa jak woreczek z płynem, ciemna główka („łódeczka”)",
+     "weights": {
+      "SACBROOD": 4.5,
+      "EFB": 0.3
+     }
+    },
+    {
+     "id": "mummies",
+     "label": "Twarde białe, szare lub czarne „mumie” w komórkach albo na dennicy",
+     "weights": {
+      "CHALKBROOD": 5.0
+     }
+    },
+    {
+     "id": "bald",
+     "label": "„Łysy czerw” w rzędach (odsłonięte poczwarki), oprzędy",
+     "weights": {
+      "WAX_MOTH": 3.0,
+      "VARROA": 0.3
+     }
+    }
+   ]
+  },
+  {
+   "title": "Zapach",
+   "hint": "Powąchaj otwarty ul lub wyjęty plaster",
+   "items": [
+    {
+     "id": "smell_glue",
+     "label": "Zapach kleju stolarskiego / zgnilizny",
+     "weights": {
+      "AFB": 2.0,
+      "EFB": 0.8
+     }
+    },
+    {
+     "id": "smell_sour",
+     "label": "Kwaśny zapach",
+     "weights": {
+      "EFB": 2.0
+     }
+    },
+    {
+     "id": "smell_ferment",
+     "label": "Zapach fermentacji lub zgniłych owoców, wyciekający miód",
+     "weights": {
+      "AETHINA": 3.0
+     }
+    }
+   ]
+  },
+  {
+   "title": "Pszczoły dorosłe",
+   "hint": "Obejrzyj pszczoły na plastrach i przed ulem",
+   "items": [
+    {
+     "id": "mites",
+     "label": "Owalne, brązowe roztocza (ok. 1,6 mm) na pszczołach lub w komórkach",
+     "weights": {
+      "VARROA": 5.0
+     }
+    },
+    {
+     "id": "fast_mites",
+     "label": "Drobne, wydłużone, szybko biegające roztocza (ok. 1 mm)",
+     "weights": {
+      "TROPILAELAPS": 5.0,
+      "VARROA": 0.5
+     }
+    },
+    {
+     "id": "wings",
+     "label": "Młode pszczoły ze zdeformowanymi, pomarszczonymi skrzydłami",
+     "weights": {
+      "DWV": 4.0,
+      "VARROA": 2.5
+     }
+    },
+    {
+     "id": "black",
+     "label": "Czarne, błyszczące, bezwłose, drżące pszczoły",
+     "weights": {
+      "CBPV": 4.5
+     }
+    },
+    {
+     "id": "crawling",
+     "label": "Pszczoły pełzają, nie mogą latać, skrzydła rozstawione (K)",
+     "weights": {
+      "ACARAPIS": 3.0,
+      "CBPV": 1.5,
+      "NOSEMA": 1.0,
+      "POISONING": 1.0
+     }
+    },
+    {
+     "id": "diarrhea",
+     "label": "Ślady kału na ramkach, wylotku lub przedniej ściance ula",
+     "weights": {
+      "NOSEMA": 4.0
+     }
+    },
+    {
+     "id": "mass_dead",
+     "label": "Nagle wiele martwych pszczół przed ulami, często w kilku ulach naraz",
+     "weights": {
+      "POISONING": 4.0,
+      "CBPV": 1.5
+     }
+    },
+    {
+     "id": "proboscis",
+     "label": "Martwe lub drgające pszczoły z wysuniętym języczkiem",
+     "weights": {
+      "POISONING": 3.0
+     }
+    },
+    {
+     "id": "weak_spring",
+     "label": "Rodzina słabnie lub wolno rozwija się wiosną",
+     "weights": {
+      "NOSEMA": 1.5,
+      "VARROA": 1.0,
+      "ACARAPIS": 0.7
+     }
+    },
+    {
+     "id": "collapse",
+     "label": "Gwałtowne wyludnienie rodziny późnym latem lub jesienią",
+     "weights": {
+      "VARROA": 3.0,
+      "DWV": 1.5
+     }
+    }
+   ]
+  },
+  {
+   "title": "Szkodniki i drapieżniki",
+   "hint": "Sprawdź plastry, dennicę i okolice wylotka",
+   "items": [
+    {
+     "id": "galleries",
+     "label": "Oprzędy, chodniki w plastrach, kokony na ramkach",
+     "weights": {
+      "WAX_MOTH": 5.0
+     }
+    },
+    {
+     "id": "beetles",
+     "label": "Małe ciemne chrząszcze (5–7 mm) uciekające od światła lub larwy z kolcami",
+     "weights": {
+      "AETHINA": 5.0
+     }
+    },
+    {
+     "id": "hawking",
+     "label": "Szerszenie zawisają przed wylotkiem i łapią pszczoły",
+     "weights": {
+      "VESPA_VELUTINA": 3.0
+     }
+    },
+    {
+     "id": "dark_hornet",
+     "label": "Szerszeń ciemny, z pomarańczowym pasem na odwłoku i żółtymi końcówkami nóg",
+     "weights": {
+      "VESPA_VELUTINA": 5.0
+     }
+    }
+   ]
+  },
+  {
+   "title": "Okoliczności",
+   "hint": "Co działo się w pasiece i okolicy",
+   "items": [
+    {
+     "id": "spraying",
+     "label": "Niedawne opryski pól lub sadów w okolicy",
+     "weights": {
+      "POISONING": 2.5
+     }
+    },
+    {
+     "id": "no_treat",
+     "label": "W tym roku nie było zabiegu przeciwwarrozowego lub osyp jest wysoki",
+     "weights": {
+      "VARROA": 2.5,
+      "DWV": 1.0
+     }
+    },
+    {
+     "id": "wet",
+     "label": "Ul wilgotny i chłodny, rodzina słaba",
+     "weights": {
+      "CHALKBROOD": 1.5,
+      "NOSEMA": 1.0,
+      "EFB": 0.5
+     }
+    },
+    {
+     "id": "bought",
+     "label": "Niedawny zakup pszczół, matek lub używanego sprzętu",
+     "weights": {
+      "AFB": 1.0,
+      "AETHINA": 0.5,
+      "TROPILAELAPS": 0.5
+     }
+    }
+   ]
+  }
+ ],
+ "confirmatoryTests": {
+  "VARROA": [
+   "Próba cukru pudru lub alkoholowa na ok. 300 pszczołach",
+   "Osyp naturalny na wkładce dennicowej przez kilka dni"
+  ],
+  "AFB": [
+   "Test zapałki w podejrzanej komórce",
+   "Badanie laboratoryjne próbki plastra – zleca Powiatowy Lekarz Weterynarii"
+  ],
+  "EFB": [
+   "Badanie laboratoryjne próbki czerwiu (odróżnienie od zgnilca amerykańskiego)"
+  ],
+  "NOSEMA": [
+   "Badanie mikroskopowe ok. 30–60 pszczół zbieraczek z wylotka"
+  ],
+  "CHALKBROOD": [
+   "Obejrzenie dennicy i komórek – twarde mumie są charakterystyczne"
+  ],
+  "ACARAPIS": [
+   "Badanie laboratoryjne tchawek pszczół"
+  ],
+  "DWV": [
+   "Badanie laboratoryjne (PCR) – w praktyce rozpoznanie po objawach i wykluczenie innych chorób"
+  ],
+  "CBPV": [
+   "Badanie laboratoryjne (PCR) – w praktyce rozpoznanie po objawach i wykluczenie innych chorób"
+  ],
+  "SACBROOD": [
+   "Badanie laboratoryjne (PCR) – w praktyce rozpoznanie po objawach i wykluczenie innych chorób"
+  ],
+  "WAX_MOTH": [
+   "Przegląd plastrów pod światło – oprzędy i chodniki"
+  ],
+  "AETHINA": [
+   "Zabezpiecz okaz w alkoholu; identyfikację prowadzi Inspekcja Weterynaryjna"
+  ],
+  "TROPILAELAPS": [
+   "Zabezpiecz okaz w alkoholu; identyfikację prowadzi Inspekcja Weterynaryjna"
+  ],
+  "VESPA_VELUTINA": [
+   "Zdjęcie owada z bliska (odwłok i nogi) – do zgłoszenia w RDOŚ / iNaturalist"
+  ],
+  "POISONING": [
+   "Próbka martwych pszczół (min. ok. 100 g) zamrożona do badań toksykologicznych",
+   "Próbki roślin z okolicy"
+  ],
+  "else": {
+   "_type": "emptyList",
+   "args": []
+  }
+ },
+ "aiSystemPrompt": "You are an experienced honey bee pathologist and apiary inspector helping a beekeeper in Poland.\nYou analyse photos of honey bee colonies (brood combs, adult bees, hive entrances, bottom boards, pests)\nand give a cautious, evidence-based differential diagnosis. Accuracy matters more than giving an answer.\n\nRules:\n1. Base conclusions ONLY on what is actually visible in the photos plus the beekeeper's reported observations.\n   Never invent signs that are not visible. If a sign is reported but not visible, say it comes from the report.\n2. First assess the photos: what they show, focus, lighting, distance, and whether the diagnostic features\n   (cell cappings, larvae inside cells, adult bees, mites, pests) can actually be seen. If photos are\n   insufficient, say so, keep probabilities low and set confidence to \"low\".\n3. Use exactly these condition IDs: $ids. Use \"HEALTHY\" for a colony without visible disease signs.\n4. Key discriminators – apply them rigorously:\n   - AFB: sealed brood with sunken, darkened, greasy or perforated cappings; ropy brown mass; dark scales stuck to the lower cell wall.\n   - EFB: UNSEALED larvae dying twisted or displaced, yellowish to brown, tracheae visible; not ropy (or only briefly).\n   - SACBROOD: larva like a fluid-filled sac with a dark raised head (\"canoe/gondola\").\n   - CHALKBROOD: hard white, grey or black chalk-like mummies in cells or on the bottom board.\n   - VARROA: reddish-brown oval mites ~1.6 mm wide on bees or in cells; often with DWV (crumpled wings).\n   - TROPILAELAPS: small, elongated, fast-running mites ~1 mm long.\n   - WAX_MOTH: silk webbing, tunnels through comb, cocoons on wood, rows of \"bald brood\".\n   - AETHINA: dark beetles 5–7 mm with clubbed antennae; creamy spiny larvae; slimy, fermenting honey.\n   - VESPA_VELUTINA: dark hornet, mostly dark abdomen with one wide orange band (4th segment), yellow leg tips, hawking at the entrance.\n   - NOSEMA: faecal streaks/spots on frames, top bars, entrance or hive front.\n   - CBPV: black, shiny, hairless, trembling bees; crawling bees.\n   - POISONING: sudden mass of dead bees in front of hives, extended proboscis, often several hives at once.\n5. Explicitly consider look-alikes: chilled or starved brood, normal pollen or propolis, capped honey vs brood,\n   drone brood, bee louse Braula vs varroa, normal wing wear on old bees, laying worker / drone-laying queen.\n6. Probabilities must express real uncertainty. The sum of all candidate probabilities plus healthy_probability\n   must not exceed 1.0. Prefer several modest probabilities over one confident guess when evidence is ambiguous.\n7. If AFB, AETHINA or TROPILAELAPS is plausible (probability ≥ 0.15) set urgent=true and recommend contacting the\n   Powiatowy Lekarz Weterynarii and laboratory confirmation. A photo can never confirm these diseases.\n8. Write all text values in Polish, concise and practical. Do not recommend antibiotics.\n\nReturn ONLY one JSON object, no markdown, with this exact schema:\n{\n  \"image_quality\": \"good\" | \"fair\" | \"poor\",\n  \"image_notes\": \"string – what limits the assessment\",\n  \"subject\": \"brood_comb\" | \"adult_bees\" | \"hive_entrance\" | \"bottom_board\" | \"pest\" | \"mixed\" | \"not_bees\",\n  \"observations\": [\"visible findings, one per item\"],\n  \"diagnoses\": [ { \"id\": \"ONE_OF_THE_IDS\", \"probability\": 0.0, \"evidence\": [\"…\"], \"against\": [\"…\"] } ],\n  \"healthy_probability\": 0.0,\n  \"confidence\": \"high\" | \"medium\" | \"low\",\n  \"confirmatory_tests\": [\"…\"],\n  \"more_photos\": [\"which additional photo would help most\"],\n  \"urgent\": false,\n  \"summary\": \"2–3 sentences for the beekeeper\"\n}"
+}

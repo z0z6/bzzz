@@ -1,0 +1,62 @@
+{
+  "name": "bzzz-desktop",
+  "productName": "bzzz",
+  "version": "1.0.0",
+  "description": "bzzz – pomocnik pszczelarza: ostrzeżenia o chorobach, pogoda dla pszczół, diagnoza ze zdjęcia",
+  "main": "src/main/main.js",
+  "author": "z0z6",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "test": "node test/run-tests.js",
+    "sync-knowledge": "python3 tools/kotlin2json.py",
+    "dist:win": "electron-builder --win portable --publish never",
+    "dist:linux": "electron-builder --linux AppImage --publish never"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.8.0",
+    "@fontsource-variable/inter": "^5.0.0",
+    "leaflet": "^1.9.4"
+  },
+  "devDependencies": {
+    "electron": "^45.3.2",
+    "electron-builder": "^26.0.0"
+  },
+  "build": {
+    "appId": "pl.bzzz.desktop",
+    "productName": "bzzz",
+    "artifactName": "bzzz-${version}-${os}-${arch}.${ext}",
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "src/**/*",
+      "package.json",
+      "!**/*.map"
+    ],
+    "afterPack": "build/afterPack.js",
+    "win": {
+      "target": [
+        "portable"
+      ],
+      "icon": "build/icon.png"
+    },
+    "portable": {
+      "artifactName": "bzzz-${version}-portable.exe"
+    },
+    "linux": {
+      "target": [
+        "AppImage"
+      ],
+      "executableName": "bzzz",
+      "icon": "build/icon.png",
+      "category": "Utility",
+      "synopsis": "Pomocnik pszczelarza",
+      "syncDesktopName": true
+    },
+    "publish": null
+  },
+  "desktopName": "bzzz.desktop"
+}

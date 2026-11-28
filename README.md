@@ -65,6 +65,20 @@ Co zabezpiecza schemat:
 - współrzędne przycinane do 3 miejsc po przecinku, notatka maks. 280 znaków;
 - potwierdzenia i usuwanie wyłącznie przez funkcje RPC (`confirm_report`, `delete_report`).
 
+## Wersja na Windows (folder `desktop/`)
+
+Aplikacja okienkowa (Electron) z tymi samymi funkcjami: pulpit, mapa ostrzeżeń (ta sama baza Supabase co Android),
+diagnoza ze zdjęcia (przeciągnij zdjęcia do okna), pogoda, choroby i porady, leki i środki, ciekawostki, linki.
+Działa w tle w zasobniku obok zegara i co 3 godziny sprawdza pogodę oraz nowe zgłoszenia (z dźwiękami bzzz).
+
+- Build: workflow **Build Windows** (`.github/workflows/desktop.yml`) → **Actions → Artifacts → bzzz-windows-portable**
+  (plik `bzzz-…-portable.exe`, bez instalacji; dane zapisuje w folderze „bzzz - dane” obok pliku .exe).
+- Analiza zdjęć: **konto Claude** (Pro/Max – aplikacja jednym kliknięciem instaluje oficjalny Claude Code i otwiera
+  logowanie) albo klucz API Claude / Gemini / OpenAI.
+- Treści (choroby, leki, ankieta objawów, ciekawostki, ikony) są przenoszone z kodu Androida skryptami
+  `desktop/tools/kotlin2json.py` i `desktop/tools/icons2js.py` – po zmianach w Androidzie uruchom je ponownie.
+- Lokalnie: `cd desktop && npm install && npm start`, testy: `npm test`.
+
 ## Analiza zdjęć AI
 
 Ustawienia → **Analiza zdjęć (AI)** → wybierz dostawcę, wklej klucz API → „Sprawdź”.
