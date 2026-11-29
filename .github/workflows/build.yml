@@ -43,7 +43,8 @@ jobs:
             echo "$SIGNING_KEYSTORE_BASE64" | base64 -d > "$RUNNER_TEMP/release.jks"
             echo "SIGNING_KEYSTORE_PATH=$RUNNER_TEMP/release.jks" >> "$GITHUB_ENV"
           else
-            echo "Brak sekretu SIGNING_KEYSTORE_BASE64 – APK zostanie podpisany kluczem debug."
+            if [[ "$GITHUB_REF" == refs/tags/v* ]]; then echo "::error::Brak sekretów podpisu – wydanie nie może być podpisane kluczem debug."; exit 1; fi
+            echo "::warning::Brak sekretu SIGNING_KEYSTORE_BASE64 – APK zostanie podpisany kluczem debug (tylko do testów)."
           fi
 
       - name: Budowanie APK

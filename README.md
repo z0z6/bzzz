@@ -46,7 +46,7 @@ Bez żadnych sekretów aplikacja się zbuduje i będzie działać w **trybie lok
 > więc nowej wersji nie da się zainstalować „na” starą (trzeba odinstalować). Własny klucz zrób raz:
 >
 > ```bash
-> keytool -genkeypair -v -keystore release.jks -alias pszczoly -keyalg RSA -keysize 2048 -validity 10000
+> keytool -genkeypair -v -keystore release.jks -alias pszczoly -keyalg RSA -keysize 4096 -validity 10000
 > base64 -w0 release.jks > release.jks.b64   # zawartość wklej jako SIGNING_KEYSTORE_BASE64
 > ```
 > Pliku `release.jks` nie dodawaj do repozytorium i zachowaj kopię.
